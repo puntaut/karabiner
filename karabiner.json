@@ -189,35 +189,6 @@
                         ]
                     },
                     {
-                        "description": "RightCommand + 0,-,= (ChangeWifiConnections)",
-                        "manipulators": [
-                            {
-                                "from": {
-                                    "key_code": "0",
-                                    "modifiers": { "mandatory": ["right_command"] }
-                                },
-                                "to": [{ "shell_command": "/usr/sbin/networksetup -setairportnetwork en0 roongsak xaeedpuntpont" }],
-                                "type": "basic"
-                            },
-                            {
-                                "from": {
-                                    "key_code": "hyphen",
-                                    "modifiers": { "mandatory": ["right_command"] }
-                                },
-                                "to": [{ "shell_command": "/usr/sbin/networksetup -setairportnetwork en0 roongsak_5G xaeedpuntpont" }],
-                                "type": "basic"
-                            },
-                            {
-                                "from": {
-                                    "key_code": "equal_sign",
-                                    "modifiers": { "mandatory": ["right_command"] }
-                                },
-                                "to": [{ "shell_command": "/usr/sbin/networksetup -setairportnetwork en0 aunpont_5G xaeedpuntpont" }],
-                                "type": "basic"
-                            }
-                        ]
-                    },
-                    {
                         "description": "RightCommand + Letters (LaunchApplication)",
                         "manipulators": [
                             {
